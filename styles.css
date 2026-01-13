@@ -1,0 +1,80 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #7e7d7d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    background-color: #e4af1d;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.all-clear{
+    background-color: #e4af1d;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.decimal{
+    background-color: #e4af1d;
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.calculator-keys{
+    display: flex;
+    flex-wrap : wrap;
+    flex : 1;
+    justify-content: space-around;
+    gap: 10px;
+    max-width: 211px;
+    padding : 10px;
+    background-color: #2f333e;
+    border-radius: 25px;
+}
+
+.operator-keys{
+    display :flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.number-keys{
+    display :flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.calculator-screen{
+    height: 50px;
+    width: 211px;
+    font-size: 2em;
+    text-align: right;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    border-radius: 25px;
+}
+.equal-sign{
+    background-color: #1d9be4;
+    width: 50%;
+}
+.undo{
+    background-color: #1d9be4;
+    width: 50%;
+}
+.last-row{
+    display: flex;
+    gap: 10px;
+    justify-content: space-around;
+}
